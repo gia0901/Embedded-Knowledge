@@ -1,0 +1,7 @@
+# Lab 9.2: từ điển cho libFuzzer/AFL++: các "từ" của giao thức, fuzzer chèn nguyên khối vào input
+magic="GWC\x02"
+t_host="\x01"
+t_ports="\x02"
+t_auth="\x10\x08"
+token="op-admin"
+t_key="\x7e\x10"

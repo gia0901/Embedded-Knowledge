@@ -1,0 +1,11 @@
+# Lab 10.4: unit "chạy được": root, không giới hạn gì. Điểm: xem systemd.sh
+[Unit]
+Description=gw sensor gateway (basic)
+After=network-online.target
+
+[Service]
+ExecStart=/opt/gw/gw10_fixed -U 502 -c /etc/gw/gw.conf
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target

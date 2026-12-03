@@ -1,0 +1,9 @@
+# Lab 9.4: cấu hình clang-tidy cho code C mạng. Bỏ nhóm cảnh báo "dùng memcpy_s" (Annex K, glibc không có): chỉ gây ồn.
+Checks: >
+  -*,
+  clang-analyzer-*,
+  -clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling,
+  bugprone-*,
+  cert-*,
+  -cert-err33-c
+WarningsAsErrors: 'clang-analyzer-*'

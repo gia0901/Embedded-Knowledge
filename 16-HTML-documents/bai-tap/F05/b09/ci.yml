@@ -1,0 +1,13 @@
+# Lab 9.5: cùng pipeline trên GitHub Actions (GitLab CI, Jenkins tương tự). Đặt ở .github/workflows/ci.yml
+name: parser-ci
+on: [push, pull_request]
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get install -y clang libclang-rt-18-dev clang-tidy cppcheck bc
+      - run: bash ci.sh 3
+      - if: failure()                       # lưu input gây crash để tái hiện trên máy
+        uses: actions/upload-artifact@v4
+        with: { name: crashes, path: crash/ }

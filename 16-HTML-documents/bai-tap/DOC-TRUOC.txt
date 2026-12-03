@@ -1,4 +1,4 @@
-Bai thuc hanh F01 (Kien truc may tinh), F02 (He dieu hanh), F03 (Mang may tinh), F04 (Co so du lieu)
+Bai thuc hanh F01 (Kien truc may tinh), F02 (He dieu hanh), F03 (Mang may tinh), F04 (Co so du lieu), F05 (Bao mat)
 
 - Thu muc bXX/: file lab cua Bai XX (ma nguon day du, lenh build ghi o dau file).
 - Moi file .cpp la ban khung: de bai o dau file, lenh bien dich ngay ben duoi.
@@ -7,4 +7,6 @@ Bai thuc hanh F01 (Kien truc may tinh), F02 (He dieu hanh), F03 (Mang may tinh),
 - F04/sql: python3 check.py answers.sql   (can schema.sql cung thu muc)
 - F04/index: python3 check_index.py tuning.sql
 - F04/ex7 can redis-server; F04/ex3, ex4... can libsqlite3-dev (-lsqlite3).
+- F05/bXX: script .sh va ma C cua tung bai (chay tren Linux, can openssl, libssl-dev; lenh o dau file).
+  F05/common: gw.c, sensor.c va net.sh dung chung cho nhieu bai.
 - De bai day du, goi y va lien ket ly thuyet nam trong tab Thuc hanh cua tung trang.
